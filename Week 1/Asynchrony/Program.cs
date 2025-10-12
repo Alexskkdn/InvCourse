@@ -4,10 +4,10 @@ using System.Threading.Tasks;
 
 class Asynchrony
 {
-    static void Main(string[] args)
+    static async Task Main(string[] args)
     {
         SyncProcessing();
-        AsyncProcessing().Wait();
+         await AsyncProcessing();
 
         Console.WriteLine("\nНажмите любую клавишу для выхода...");
         Console.ReadKey();
